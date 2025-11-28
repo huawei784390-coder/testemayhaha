@@ -1,0 +1,48 @@
+body {
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin: 0%;
+background: azure;
+color: rgb(161, 45, 16);
+}
+
+header{
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(45deg, rgb(25, 145, 129), rgb(52, 148, 192));
+    color: turquoise;
+
+}
+nav{
+    text-align: center;
+padding: 20px;
+background: black;
+}
+nav a{
+  color: wheat;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold
+
+}
+nav a:hover{
+    color: springgreen;
+}
+
+.place{
+   padding: 40px;
+   max-width: 900px;
+   margin: auto;
+
+}
+.place img{
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background: brown;
+    color: white;
+}
